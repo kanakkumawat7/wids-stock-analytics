@@ -1,7 +1,8 @@
 # Stock Market Analytics: From Data to Forecasts
 
-A beginner-friendly 4-week project for Winter in Data Science (WiDS) on predicting Indian stock movements using Python and NSE data, from data collection and analysis to forecasting.
-Each week has a guide (README.md), a runnable starter script, and a task for you to complete yourself
+A beginner-friendly 4-week project for Winter in Data Science (WiDS). You will learn Python for data analysis, understand how the Indian stock market works, and build and honestly evaluate a forecasting model on real NSE data.
+
+Each week has a guide (README.md), and a task for you to complete yourself
 
 **WiDS 6.0 | The Analytics Club**
 
@@ -10,13 +11,13 @@ Each week has a guide (README.md), a runnable starter script, and a task for you
 ---
 
 ## Overview
-You will work with real Indian stock market data: download it, clean it, explore it, and build simple forecasting models. Along the way you will learn how to evaluate models honestly, including how to avoid common pitfalls like look-ahead bias and overfitting.
+You will work with real Indian stock market data and write the code yourself. Each week has a guide with learning resources and a task. We start with Python and data analysis, then learn market basics, and finally build a forecasting model and test whether it works. Along the way you will learn how to evaluate models honestly, including how to avoid common pitfalls like look-ahead bias and overfitting.
 
 ## What you will learn
 - Python, NumPy, pandas and matplotlib for data analysis
-- Market basics: OHLCV data, returns, volatility
-- Statistical and time-series analysis
-- Simple forecasting models, baselines and backtesting
+- How the stock market works: OHLCV data, returns, volatility, indicators
+- Time-series analysis and the ARIMA forecasting model
+- Baselines, backtesting and honest model evaluation
 - Writing up results clearly
 
 ## Prerequisites
@@ -24,36 +25,43 @@ You will work with real Indian stock market data: download it, clean it, explore
 - No finance background needed
 
 ## Weekly plan
-| Week | Topic | Materials | Output
-|------|-------|-----------| ------|
-| 1 | Python foundations (pandas, numpy, matplotlib, EDA, market basics) | [week1](./week1) | price/returns/volatility plots |
-| 2 | Coming soon | | |
-| 3 | Coming soon | | |
-| 4 | Coming soon | | |
+| Week | Topic | Output |
+|------|-------|--------|
+| 1 | [Python for data analysis](./week1/README.md): Python, NumPy, pandas, matplotlib | Notebook exploring a real stock |
+| 2 | Market basics (Zerodha Varsity) and applying them in code | Notebook with returns, volatility and indicators |
+| 3 | Time series and ARIMA | Fitted ARIMA model |
+| 4 | Evaluation, backtesting and final report | Final report and notebook |
+
+> Each week's guide is added when that week starts.
+
+---
 
 ## Getting started
-1. Clone the repository
-   ```bash
-   git clone https://github.com/kanakkumawat7/wids-stock-analytics.git
-   cd wids-stock-analytics
-   ```
-2. Create a virtual environment and install dependencies
-   ```bash
-   python -m venv venv
-   source venv/bin/activate        # Windows: venv\Scripts\activate
-   pip install -r requirements.txt
-   ```
-3. Start with [Week 1](./week1/README.md)
+We recommend **Google Colab**, which runs in your browser with nothing to install. Setup steps are in the [Week 1 guide](./week1/README.md).
+
+Prefer working on your own laptop? Install Python and Jupyter, then run `pip install -r requirements.txt` and `jupyter notebook`.
+
+> Start with [Week 1](./week1/README.md)
+
+---
 
 ## Ground rules
 1. Always split data by time, never randomly. Train on the past, test on the future.
-2. No look-ahead. Never use future information to predict the past.
+2. No look-ahead: never use future information to predict the past.
 3. Compare every model against a simple baseline.
 4. Report results honestly, including negative ones.
-5. Log your progress and write what you learned weekly in [`docs/PROGRESS.md`](./docs/PROGRESS.md).
+5. Write your own code. Use the resources and ask questions, but do not copy someone else's solution.
+
+---
 
 ## Submission
-Two submissions would be required: Mid-Term Submission and Final Submission. Submit your notebook or script, your plots, and a short entry in `docs/PROGRESS.md`.
+There are two submissions:
+- **Mid-term submission** (after Week 2): date to be updated soon
+- **Final submission** (after Week 4): date to be updated soon
+
+Each week's guide says what to submit and links the submission form.
+
+---
 
 ## Disclaimer
 This project is for educational purposes only and is not financial advice.
