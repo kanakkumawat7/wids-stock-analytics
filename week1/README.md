@@ -3,7 +3,7 @@
 > Goal: learn the Python tools we will use for the rest of the project (Python, NumPy, pandas and matplotlib), and use them to explore real NSE stock data.
 > No finance knowledge is needed this week.
 ---
-> Time commitment: the usual 8-10 hours spread across the week.
+> Time commitment: the usual ~8 hours spread across the week.
 ---
 
 ## Setup
