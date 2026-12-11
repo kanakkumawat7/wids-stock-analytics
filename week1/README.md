@@ -64,6 +64,7 @@ if isinstance(df.columns, pd.MultiIndex):   # newer yfinance versions
 ```
 
 **Close** is the day's last price. A **return** is the percentage change from the previous day.
+Stuck on a term? See the [glossary](./market-basics.md).
 
 Then, in a notebook:
 1. **Inspect** the data with `head()`, `tail()`, `info()` and `describe()`, and count missing values. Write one line on what each column means.
