@@ -17,7 +17,7 @@ Each trading day is summarised by five numbers:
 
 ## Returns
 Daily return = (today's close - yesterday's close) / yesterday's close
-In pandas: `df["Close"].pct_change()`
+(In pandas, you may use: `df["Close"].pct_change()` , but it can be done without this and is suggested to do without this on first go { try with basics } )
 
 ## Moving averages
 The average of the last N closing prices (e.g. 20 days). It smooths out daily noise and shows the trend.
