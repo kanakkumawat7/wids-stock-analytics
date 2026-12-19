@@ -38,17 +38,15 @@ Read these chapters of [Module 2: Technical Analysis](https://zerodha.com/varsit
 | 1 | [Background](https://zerodha.com/varsity/chapter/background/) | What technical analysis is |
 | 2 | [Introducing Technical Analysis](https://zerodha.com/varsity/chapter/introducing-technical-analysis/) | The assumptions behind it |
 | 3 | [The Chart Types](https://zerodha.com/varsity/chapter/chart-types/) | Line, bar and candlestick charts |
-| 4 | [Getting Started with Candlesticks](https://zerodha.com/varsity/chapter/getting-started-candlesticks/) | How to read a single candle |
-| 5-7 | Single Candlestick Patterns ([Part 1](https://zerodha.com/varsity/chapter/single-candlestick-patterns-part-1/), [Part 2](https://zerodha.com/varsity/chapter/single-candlestick-patterns-part-2/), [Part 3](https://zerodha.com/varsity/chapter/single-candlestick-patterns-part-3/)) | Marubozu, Doji, Hammer (optional, skim only) |
-| 12 | [Volumes](https://zerodha.com/varsity/chapter/volumes/) | What trading volume tells you |
-| 13 | [Moving Averages](https://zerodha.com/varsity/chapter/moving-averages/) | Moving averages and the crossover idea |
-| 14 | [Indicators (Part 1)](https://zerodha.com/varsity/chapter/indicators-part-1/) | RSI |
-| 15 | [Indicators (Part 2)](https://zerodha.com/varsity/chapter/indicators-part-2/) | MACD and Bollinger Bands |
-
-> **Important:** indicators like RSI and MACD are formulas applied to past prices, and traders use them as signals. There is no proof that they reliably predict the future. In this project you will study how they work and look at them critically, not use them as trading advice.
 
 ### Extra reading (optional)
-The rest of Modules 1 and 2, plus Varsity's modules on Fundamental Analysis, Risk Management and Trading Systems. Browse them all at [zerodha.com/varsity/modules](https://zerodha.com/varsity/modules/).
+[Volumes](https://zerodha.com/varsity/chapter/volumes/),
+ [Indicators (Part 1)](https://zerodha.com/varsity/chapter/indicators-part-1/),
+ [Indicators (Part 2)](https://zerodha.com/varsity/chapter/indicators-part-2/),
+ [Moving Averages](https://zerodha.com/varsity/chapter/moving-averages/) and 
+the rest of Modules 1 and 2, plus Varsity's modules on Fundamental Analysis, Risk Management and Trading Systems. Browse them all at [zerodha.com/varsity/modules](https://zerodha.com/varsity/modules/).
+
+> **Important:** indicators like RSI and MACD are formulas applied to past prices, and traders use them as signals. There is no proof that they reliably predict the future. In this project you will study how they work and look at them critically, not use them as trading advice.
 
 
 ---
