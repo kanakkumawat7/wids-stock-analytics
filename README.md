@@ -28,8 +28,8 @@ You will work with real Indian stock market data and write the code yourself. Ea
 | Week | Topic | Output |
 |------|-------|--------|
 | 1 | [Python for data analysis](./week1/README.md): Python, NumPy, pandas, matplotlib | Notebook exploring a real stock |
-| 2 | Market basics (Zerodha Varsity) and applying them in code | Notebook with returns, volatility and indicators |
-| 3 | Time series and ARIMA | Fitted ARIMA model |
+| 2 | [Market basics (Zerodha Varsity)](./week2/README.md) and applying them in code | Notebook with returns, volatility and indicators |
+| 3 | [Time series and ARIMA](./week3/README.md) | Fitted ARIMA model |
 | 4 | Evaluation, backtesting and final report | Final report and notebook |
 
 > Each week's guide is added when that week starts.
